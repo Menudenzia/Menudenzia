@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://jordymiranda.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/jm-logo-dark.svg">
-      <img src="assets/jm-logo-light.svg" alt="Jordy Miranda · JM" width="300">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/jm-logo-dark.png">
+      <img src="assets/jm-logo-light.png" alt="Jordy Miranda · JM" width="300">
     </picture>
   </a>
 </p>
